@@ -2,10 +2,14 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "nurie",
+      "name": "minigames",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8123"],
-      "port": 8123
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8124"
+      ],
+      "port": 8124
     }
   ]
 }
